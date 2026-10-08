@@ -1,1 +1,1 @@
-Welcome to the nextjs wiki!
+[Aicsm Skill's](https://www.aicsm.com)
